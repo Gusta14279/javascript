@@ -1,0 +1,6 @@
+Passo 1 - Fazer a instalação do MinGW para compilar -> https://sourceforge.net/projects/mingw/
+Passo 2 - Instalar, e selecionar a opção G++(clicar em installation no canto superior esquerdo e aplicar)
+Passo 3 - Instalar no Visual Studio Code a extensão C/C++ Compile Run
+Passo 4 - Entrar em variáveis de ambiente do windows
+Passo 5 - Acessar path -> selecionar para criar novo -> colar este caminho: C:\MinGW\bin
+Passo 6 - Agora está concluído.
